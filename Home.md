@@ -22,10 +22,12 @@ berikut 2 file model yang dibuat pada praktikum ini
 https://user-images.githubusercontent.com/62321882/87180201-abf4db80-c312-11ea-82d6-d511d3913938.png
 dalam praktikum ini saya membuat 2 method yakni method index yang pertama kali di akse  apabila membuka project ini dan juga method login yang merupakan sebagai if else untuk masuk ke menu utama yakni tabel , namun untuk pengkondisian nya saya  belum bisa membuatnya 
 <br>
-3. view berikutnya adalah view dimana penghubung anatara user dengan system  dalam pratikum ini saya membuat 2 file yakni , login dan home yang dimana merupakan tabel latihan pada modul ci 4 , beriut gambarnya <br>
+3. berikutnya adalah view dimana penghubung anatara user dengan system  dalam pratikum ini saya membuat 2 file yakni , login dan home yang dimana merupakan tabel latihan pada modul ci 4 , beriut gambarnya <br>
 https://user-images.githubusercontent.com/62321882/87180501-3b9a8a00-c313-11ea-9624-6d5ce397071a.png <br>
 https://user-images.githubusercontent.com/62321882/87180578-61279380-c313-11ea-9fef-0acc181f9c32.png <br>
 setelah itu untuk mengakses project ini sebelumnya dapat menuliskan kode php spark serve pada terminal , demikian..
+4. update terbaru .. karena pengathuan saya tentang alur controll dari ci 4 ini sendiri belum terlalu mendalam jadi saya mencoba menerapkan method validation pada view nya langsung .
+
 
 
 
