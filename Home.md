@@ -10,5 +10,8 @@ didalam controller terdapat if else untuk mencocokan antara input login dengan d
 https://user-images.githubusercontent.com/62321882/87803833-a739a580-c885-11ea-9144-c5e584712deb.png
 dan session di bawah ini : <br>
 https://user-images.githubusercontent.com/62321882/87803996-d3552680-c885-11ea-85f7-1a9660fde099.png<br>
+4. kemudian login sederhana yang di tambahkan required agar user tidak bisa mengisi form kosong <br>
+https://user-images.githubusercontent.com/62321882/87804176-12837780-c886-11ea-8cc0-f5f0dccf9d29.png
+
 
 
