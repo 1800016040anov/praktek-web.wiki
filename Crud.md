@@ -10,4 +10,5 @@ https://user-images.githubusercontent.com/62321882/87806344-4e6c0c00-c889-11ea-9
 disini variable user merupakan panggilan dari variable yang sebelumnya di definiskan pada kontroller untuk memanggil model , berikut view controllernya <br> https://user-images.githubusercontent.com/62321882/87807008-51b3c780-c88a-11ea-92a4-6794483e8570.png <br>
 dalam pendefinisian model penulis hanya menggunakan 2 funcction , 1 function buat login yang kedua function buat crud dengan syntaq seperti dibawah ini <br> 
 https://user-images.githubusercontent.com/62321882/87807217-93dd0900-c88a-11ea-89d9-3e09adbee0ab.png
+<br> kemudian berikutnya adalah view/ create pada view ini penulis mencoba unutk membuat link dari tampilan awal yang baru saja dijelaskan oleh penulis  kepada satu file yang akan memanggil form  pada controller , berikut gambarnya <br>
  
