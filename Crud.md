@@ -11,4 +11,6 @@ disini variable user merupakan panggilan dari variable yang sebelumnya di defini
 dalam pendefinisian model penulis hanya menggunakan 2 funcction , 1 function buat login yang kedua function buat crud dengan syntaq seperti dibawah ini <br> 
 https://user-images.githubusercontent.com/62321882/87807217-93dd0900-c88a-11ea-89d9-3e09adbee0ab.png
 <br> kemudian berikutnya adalah view/ create pada view ini penulis mencoba unutk membuat link dari tampilan awal yang baru saja dijelaskan oleh penulis  kepada satu file yang akan memanggil form  pada controller , berikut gambarnya <br>
- 
+ https://user-images.githubusercontent.com/62321882/87807558-f7673680-c88a-11ea-9497-58b1800ee5cf.png <br>
+pada gambar diatas terdapat 2 function yang berhungan dengan create yakni fungsi yang mengarahkan kepada form dan juga fungsi yang mengarah pada fungsi save data , yang didalamnya juga terdapat validasi agar pengguna dapat menambah data secara teratur dan tertib.<br>
+setelah itu penulis membuat tombol dan link tentang edit dan hapus 
