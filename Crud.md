@@ -15,4 +15,24 @@ https://user-images.githubusercontent.com/62321882/87807217-93dd0900-c88a-11ea-8
 pada gambar diatas terdapat 2 function yang berhungan dengan create yakni fungsi yang mengarahkan kepada form dan juga fungsi yang mengarah pada fungsi save data , yang didalamnya juga terdapat validasi agar pengguna dapat menambah data secara teratur dan tertib.<br>
 setelah itu penulis membuat tombol dan link tentang edit dan hapus ,<br>
 cukup simple kedua fungsi ini , yang pertama hapus merupakan sebuah fungsi yang sudah disediakan oleh CI jadi penulis hanya menggunakannya saja dan menambhkan season serta alert keterangan process yang terjadi dan hasil dari proses tersebut , kemudian berikutnya edit/ update sama seprti create hanya saja kita memerlukan satu identitas pada link buttonnya agar ketika di klik akan menampilkan isian yang sama dan mengarah kepada database yang peratama pada hal ini admin menggunakan slug yang akan menjadi penyambung antara controller dan view editnya ,, untuk edit penulis tidak menggunakan rule validation melainkan hanya memasukkan fungsi required pada form  <br>
-https://user-images.githubusercontent.com/62321882/87807976-8d02c600-c88b-11ea-8c7c-f8e652a5c6af.png
+https://user-images.githubusercontent.com/62321882/87807976-8d02c600-c88b-11ea-8c7c-f8e652a5c6af.png <br> berikutnya yang terakhir adalah fungsi logut 
+fungsi ini sangat simple karena sudah ada fungctionnya pada ci  adapaun fungsi nya seperti gambar dibawah <br>
+https://user-images.githubusercontent.com/62321882/87808537-7741d080-c88c-11ea-9c56-77b598773cf6.png <br> 
+
+berikut tampilan tampilan yang penulis hasilkan <br>
+1. halaman login <br>
+https://user-images.githubusercontent.com/62321882/87808702-c25be380-c88c-11ea-845e-74a02e3e76d2.png <br>
+2.halaman index / halaman utama <br>
+https://user-images.githubusercontent.com/62321882/87808815-f931f980-c88c-11ea-8084-68b3c129781b.png <br>
+3.halaman statis about <br>
+https://user-images.githubusercontent.com/62321882/87808921-21215d00-c88d-11ea-9f7b-553f572203f5.png <br>
+4. halaman tambah data <br> 
+https://user-images.githubusercontent.com/62321882/87809033-48782a00-c88d-11ea-989b-fdc980326340.png <br>
+5. halaman edit/update data <br>
+https://user-images.githubusercontent.com/62321882/87809116-69407f80-c88d-11ea-86ee-ebb0dafc78c5.png<br>
+
+kemudian bebrapa tombol seperti yang terlihat pada halaman utama yakni ada tambah data, edit data, hapus data, logout,user profile , home, dan about <br> 
+
+
+
+
