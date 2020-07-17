@@ -1,5 +1,5 @@
 # form login 
-pada form lagin dengan ci 4 ini cukup sederhana <br> 
+berikut langkah langkang pada praktikum memembuat form login dengan ci 4  <br> 
 1. mengatur database dalam enviorment , mencocokkan dengan database yang kita punya, tidak lupajuga mengganti sementara enviorment dari production ke development<br>
 https://user-images.githubusercontent.com/62321882/87803158-b4a26000-c884-11ea-9aa9-75788b46a7b9.png <br>
 2. berikutnya menuju ke model untuk mengatur pemanggilan databsenya <br>
