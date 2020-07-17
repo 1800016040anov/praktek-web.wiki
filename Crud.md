@@ -22,9 +22,9 @@ https://user-images.githubusercontent.com/62321882/87808537-7741d080-c88c-11ea-9
 berikut tampilan tampilan yang penulis hasilkan <br>
 1. halaman login <br>
 https://user-images.githubusercontent.com/62321882/87808702-c25be380-c88c-11ea-845e-74a02e3e76d2.png <br>
-2.halaman index / halaman utama <br>
+2. halaman index / halaman utama <br>
 https://user-images.githubusercontent.com/62321882/87808815-f931f980-c88c-11ea-8084-68b3c129781b.png <br>
-3.halaman statis about <br>
+3. halaman statis about <br>
 https://user-images.githubusercontent.com/62321882/87808921-21215d00-c88d-11ea-9f7b-553f572203f5.png <br>
 4. halaman tambah data <br> 
 https://user-images.githubusercontent.com/62321882/87809033-48782a00-c88d-11ea-989b-fdc980326340.png <br>
