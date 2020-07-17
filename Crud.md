@@ -7,4 +7,7 @@ didalam navbar ada berapa fitur yang penulis buat yakni nama(brand),home , about
 https://user-images.githubusercontent.com/62321882/87805800-8292fd00-c888-11ea-9633-3967a015fdfc.png <br>
  secara umum pada folder views penulis mebuat tiga buah anak folder yakni layout sebagai template , home dan about sebagai tampilan satatic dan folder user untuk function CRUD, dalam perkembangannya hal yang pertama kita buat adalah tabel view yang menampilkan user profile dengan kodingan sebagai berikut 
 https://user-images.githubusercontent.com/62321882/87806344-4e6c0c00-c889-11ea-9884-ff0167adaad3.png <br> 
-disini user 
+disini variable user merupakan panggilan dari variable yang sebelumnya di definiskan pada kontroller untuk memanggil model , berikut view controllernya <br> https://user-images.githubusercontent.com/62321882/87807008-51b3c780-c88a-11ea-92a4-6794483e8570.png <br>
+dalam pendefinisian model penulis hanya menggunakan 2 funcction , 1 function buat login yang kedua function buat crud dengan syntaq seperti dibawah ini <br> 
+https://user-images.githubusercontent.com/62321882/87807217-93dd0900-c88a-11ea-89d9-3e09adbee0ab.png
+ 
